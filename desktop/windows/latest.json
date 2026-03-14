@@ -1,8 +1,8 @@
 ﻿{
     "version":  "1.0.8",
     "channel":  "stable",
-    "sha256":  "",
+    "sha256":  "d821b90a06423c76b5f76f6bae915ac3d85128504d477cb28110c4a0e88c2af5",
     "mandatory":  false,
-    "url":  "https://github.com/colazero/gbpos-updates/releases/download/v1.0.8/gbpos-desktop-windows-v1.0.8.exe",
-    "notes":  "修复报表与更新流程"
+    "url":  "https://github.com/colazero/gbpos-updates/releases/download/v1.0.8/CueTime.Setup.0.0.1.exe",
+    "notes":  "桌面安装包更新为 dist19 最新构建"
 }
