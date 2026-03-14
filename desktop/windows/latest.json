@@ -1,0 +1,8 @@
+﻿{
+    "version":  "1.0.8",
+    "channel":  "stable",
+    "sha256":  "",
+    "mandatory":  false,
+    "url":  "https://github.com/colazero/gbpos-updates/releases/download/v1.0.8/gbpos-desktop-windows-v1.0.8.exe",
+    "notes":  "修复报表与更新流程"
+}

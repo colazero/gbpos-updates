@@ -1,0 +1,9 @@
+﻿{
+    "versionName":  "1.0.8",
+    "channel":  "stable",
+    "sha256":  "",
+    "versionCode":  11,
+    "mandatory":  false,
+    "url":  "https://github.com/colazero/gbpos-updates/releases/download/v1.0.8/gbpos-android-v1.0.8.apk",
+    "notes":  "修复报表与更新流程"
+}
