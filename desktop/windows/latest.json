@@ -1,8 +1,8 @@
 ﻿{
     "version":  "1.0.8",
     "channel":  "stable",
-    "sha256":  "d821b90a06423c76b5f76f6bae915ac3d85128504d477cb28110c4a0e88c2af5",
+    "sha256":  "cf0392b117184b2a21af6aad31d8fc061b79d99fa4b71145b93620ef8c66a7a6",
     "mandatory":  false,
     "url":  "https://github.com/colazero/gbpos-updates/releases/download/v1.0.8/CueTime.Setup.0.0.1.exe",
-    "notes":  "桌面安装包更新为 dist19 最新构建"
+    "notes":  "桌面安装包已替换为最新重新打包版本（2026-03-14）"
 }
