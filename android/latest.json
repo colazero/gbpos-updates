@@ -1,9 +1,9 @@
-﻿{
-    "versionName":  "1.0.8",
-    "channel":  "stable",
-    "sha256":  "",
-    "versionCode":  11,
-    "mandatory":  false,
-    "url":  "https://github.com/colazero/gbpos-updates/releases/download/v1.0.8/gbpos-android-v1.0.8.apk",
-    "notes":  "修复报表与更新流程"
+{
+  "versionName": "1.1.17",
+  "channel": "stable",
+  "sha256": "572bac4955f8d6531d61c7a9eeb4703f492957ebeeacc5831bac6d9a3e549433",
+  "versionCode": 27,
+  "mandatory": false,
+  "url": "https://github.com/colazero/gbpos-updates/releases/download/v1.1.17/gbpos-android-v1.1.17.apk",
+  "notes": "v1.1.17 更新内容：\n\n• 外带 / 休息区订单可以直接在安卓收银台结账：选现金 / 转账 / 扫码 / 刷卡，输入收到现金自动算找零，结完可打印小票；网络失败重试不会重复收款；挂在球台上的订单仍随球台结账。\n• 订单页巧粉改版：待接单 / 制作中 / 已完成 / 历史 分页，卡片显示桌号、来源和等待时间（超过 3 分钟变红），非当天的单带日期前缀；作废弹窗重新排版。\n• 换台改为底部选台面板（空台三列网格）；作废数量可用 - / + 调整。\n• 经营 / 报表改版：期间筛选、日期切换、深色主卡与涨跌提示、球台利用率条、异常高亮；经营页可在销售 / 采购间切换。\n• 店长：分段切换，新增灯控面板（亮 / 灭统计、刷新、点按开关）；库存预警阈值卡片；采购审核分页与状态中文化。\n• 入库 / 盘点 / 二维码 / 库存预警 / 采购审核 / 审计任务：巧粉样式；入库重复商品合并一行、- / + 调数量、固定合计栏与「提交审核」，扫码找不到商品有提示；盘点显示剩余小时并按截止时间排序。\n• 登录 / 注册 / 找回密码 / 重设密码：统一巧粉表单，注册密码掩码显示。"
 }
