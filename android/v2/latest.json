@@ -1,0 +1,9 @@
+{
+  "versionName": "1.1.25",
+  "channel": "stable",
+  "sha256": "f85f51a02f6af85da69e70bd547f8d51c16ce5cd54ff91a8738753a0517b8b47",
+  "versionCode": 30,
+  "mandatory": false,
+  "url": "https://github.com/colazero/gbpos-updates/releases/download/v1.1.25/gbpos-android-v1.1.25.apk",
+  "notes": "v1.1.25 更新内容\n\n• 进入采购审核页或从后台返回时，应用会自动刷新采购单和待审核数量。\n• 编辑商品资料时保留最新库存，避免覆盖其他员工刚完成的销售或入库。\n• 在库存页点「调整库存」，可填写增减数量或实盘数量并记录原因。盘点期间库存有变化时，请刷新后重新核对。"
+}
